@@ -48,7 +48,5 @@ Backend Web Developer skilled in **Laravel** and **MySQL**, specializing in API 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nhatnathando&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nhatnathando&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
