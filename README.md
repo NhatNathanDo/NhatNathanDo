@@ -63,9 +63,6 @@ class NathanDo extends BackEndDeveloper
   <img width="480" src="https://streak-stats.demolab.com?user=NhatNathanDo&theme=dark&background=09090b&border=27272a&ring=c17f3a&fire=c17f3a&currStreakLabel=c17f3a&sideLabels=a1a1aa&dates=71717a&currStreakNum=fafafa&sideNums=fafafa" />
 </div>
 <br/>
-<div align="center">
-  <img width="720" src="https://github-readme-activity-graph.vercel.app/graph?username=NhatNathanDo&bg_color=09090b&color=c17f3a&line=c17f3a&point=fafafa&area=true&area_color=c17f3a&hide_border=false&border_color=27272a" />
-</div>
 
 </details>
 
