@@ -53,11 +53,6 @@ class NathanDo extends BackEndDeveloper
 <details open>
 <summary><b>📊 &nbsp;GitHub Stats</b></summary>
 <br/>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NhatNathanDo&show_icons=true&theme=dark&bg_color=09090b&title_color=c17f3a&icon_color=c17f3a&text_color=a1a1aa&border_color=27272a&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NhatNathanDo&layout=compact&theme=dark&bg_color=09090b&title_color=c17f3a&text_color=a1a1aa&border_color=27272a&langs_count=6" />
-</div>
 <br/>
 <div align="center">
   <img width="480" src="https://streak-stats.demolab.com?user=NhatNathanDo&theme=dark&background=09090b&border=27272a&ring=c17f3a&fire=c17f3a&currStreakLabel=c17f3a&sideLabels=a1a1aa&dates=71717a&currStreakNum=fafafa&sideNums=fafafa" />
